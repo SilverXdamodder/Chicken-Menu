@@ -31,23 +31,26 @@
       "discord-id": "810014649490997311"
     },
     {
-      "name": "1x1x1x1VR121",
+      "name": "VR12",
       "user-id": "86AF3B9F3A525AA8",
       "discord-id": "810014649490997311"
     },
     {
-      "name": "1x1x1x1VR1212",
-      "user-id": "B3B46AA3FC3BAEB",
+      "name": "VR12",
+      "user-id": "VR12",
       "discord-id": "810014649490997311"
     },
     {
-      "name": "1x1x1x1VR123",
+      "name": "VR12",
       "user-id": "4F37AE2B357CCBB9",
       "discord-id": "810014649490997311"
     }
   ],
   "super-admins": [
-    "SilverX"
+    "SilverX",
+    "MrChicken",
+    "fragment",
+    "VR12"
   ],
   "beta-users": [
     "CA9588EB78C2D7DD"

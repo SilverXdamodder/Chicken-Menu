@@ -59,7 +59,17 @@
   "april_fools": {
     "sex": false
   },
-  "patreon": [],
+  "patreon": [
+    {
+      "user-id": "CA9588EB78C2D7DD",
+      "discord-id": 1488271025035542630,
+      "name": "The King",
+      "tier": "The King",
+      "color": "#9819ed",
+      "photo": "https://cdn.discordapp.com/avatars/1488271025035542630/f12b1c461e8cad62b704b25e7e5f3e22.png?size=4096",
+      "expires": 
+    }
+  ],
   "detected-mods": [
     "Kick Gun",
     "Kick All",

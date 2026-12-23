@@ -97,8 +97,9 @@
     "fragment",
     "Sharky"
   ],
-  "beta-users": [
-    "CA9588EB78C2D7DD"
+  "owners": [
+    "CA9588EB78C2D7DD",
+    "731C904E18FF6D50"
   ],
   "beta": false,
   "april_fools": {

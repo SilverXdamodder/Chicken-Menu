@@ -12,6 +12,11 @@
     },
     {
       "name": "SilverX",
+      "user-id": "95F8B0BAE5534326",
+      "discord-id": "1488271025035542630"
+    },
+    {
+      "name": "SilverX",
       "user-id": "45A4A5DB985D4DA4",
       "discord-id": "1488271025035542630"
     },
@@ -99,11 +104,6 @@
       "name": "smelliot",
       "user-id": "BED54E8473466614",
       "discord-id": "1533109786651004939"
-    },
-    {
-      "name": "SilverX",
-      "user-id": "95F8B0BAE5534326",
-      "discord-id": "1488271025035542630"
     }
   ],
   "super-admins": [
